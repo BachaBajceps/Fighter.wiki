@@ -8,3 +8,22 @@
 ![Lewy czy Prawy](https://i.ibb.co/410NnZp/Adnotacja-2019-07-29-185205.png)
 
 **Wybieramy na który przycisk mamy makro**
+
+***
+![Bindy](https://i.ibb.co/gyjK86D/Adnotacja-2019-07-29-185953.png)
+
+**Wlanczanie - Bind na włączanie/wyłączanie skryptu**
+
+**Kilof - Bind przełączający na kilof**
+
+**Wędka - Bind przełączający na wędkę**
+***
+![pola](https://i.ibb.co/GvD639p/Adnotacja-2019-07-29-190346.png)
+
+**W wyznaczonych polach wpisujemy:**
+
+**_m - Pole Miecza_**
+
+**_w - Pole Wędki_**
+
+**_k - Pole Kilofa_**
