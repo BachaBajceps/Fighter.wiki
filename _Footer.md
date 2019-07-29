@@ -27,3 +27,9 @@
 **_w - Pole Wędki_**
 
 **_k - Pole Kilofa_**
+***
+![Aktualizuj Pomoc](https://i.ibb.co/GTj7yWP/Adnotacja-2019-07-29-190815.png)
+
+**Aktualizuj - przenosi na stronę pobierania**
+
+**POMOC - przenosi na stronę pomocy**
