@@ -1,4 +1,4 @@
-### Ustawienia:
+## Ustawienia:
 ***
 
 ![Ustawienia prędkości](https://i.ibb.co/wsvkKZr/Adnotacja-2019-07-29-184755.png)
@@ -33,3 +33,27 @@
 **Aktualizuj - przenosi na stronę pobierania**
 
 **POMOC - przenosi na stronę pomocy**
+***
+
+
+## Wirus?!?(jak pobrać):
+
+![pobieranie 1](https://i.ibb.co/JRjYPSc/Adnotacja-2019-07-30-085917.png)
+
+**Klikamy w strzałkę**
+
+![pobieranie 2](https://i.ibb.co/mqSgsbB/Adnotacja-2019-07-30-090000.png)
+
+**Klikamy w  _Zachowaj_**
+
+![ikona](https://i.ibb.co/7WH0tG4/Adnotacja-2019-07-30-090111.png)
+
+**Po wypakowaniu otwieramy Fighter.exe**
+
+![wirus 1](https://i.ibb.co/Fbc386r/Adnotacja-2019-07-30-090147.png)
+
+**Klikamy _Więcej informacji_**
+
+![wirus 2](https://i.ibb.co/Wzc3kth/Adnotacja-2019-07-30-090217.png)
+
+**Klikamy Uruchom mimo to**
