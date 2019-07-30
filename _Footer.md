@@ -18,7 +18,7 @@
 
 **Wędka - Bind przełączający na wędkę**
 ***
-![pola](https://i.ibb.co/GvD639p/Adnotacja-2019-07-29-190346.png)
+![pola](https://i.ibb.co/PMr2pFP/Adnotacja-2019-07-30-083051.png)
 
 **W wyznaczonych polach wpisujemy:**
 
